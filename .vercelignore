@@ -1,0 +1,9 @@
+backend/.env
+backend/.env.vercel
+backend/__pycache__/
+# Original 121 MB model. The compressed 23.6 MB copy is uploaded instead.
+backend/uber_models.joblib
+frontend/node_modules/
+frontend/dist/
+node_modules/
+.chrome-test/
